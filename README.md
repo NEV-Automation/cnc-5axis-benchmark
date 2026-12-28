@@ -97,14 +97,14 @@ Time in seconds; in brackets as a multiple of the NEVOS time.
 | Program | Path tolerance | NEVOS | NEVOS, lower jerk limit | LinuxCNC tpnext | LinuxCNC scurvemod | LinuxCNC jerk-limited | LinuxCNC default |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | impeller_blade | 0.1 mm | 2694 | 3497 (1.30) | 7299 (2.71) | 8864 (3.29) | 15151 (5.62) | 5666 (2.10) |
-| impeller_blade | 0.013 mm | 2832 |  | 7183 (2.54) | 8912 (3.15) | 15131 (5.34) | 5740 (2.03) |
-| impeller_blade | 0.001 mm | 4038 |  | 8858 (2.19) | 10450 (2.59) | 15191 (3.76) | 7164 (1.77) |
+| impeller_blade | 0.013 mm | 2832 | 3709 (1.31) | 7183 (2.54) | 8912 (3.15) | 15131 (5.34) | 5740 (2.03) |
+| impeller_blade | 0.001 mm | 4038 | 5540 (1.37) | 8858 (2.19) | 10450 (2.59) | 15191 (3.76) | 7164 (1.77) |
 | impeller_hub | 0.1 mm | 1135 | 1509 (1.33) | 2010 (1.77) | 2305 (2.03) | 3120 (2.75) | 1363 (1.20) |
 | impeller_hub | 0.013 mm | 1276 | 1702 (1.33) | 2056 (1.61) | 2342 (1.84) | 3090 (2.42) | 1386 (1.09) |
-| impeller_hub | 0.001 mm | 1514 |  | 2190 (1.45) | 2506 (1.66) | 3108 (2.05) | 1573 (1.04) |
-| turbine_blade | 0.1 mm | 729 |  | 2272 (3.12) | 2918 (4.00) | 6824 (9.36) | 2645 (3.63) |
-| turbine_blade | 0.013 mm | 748 |  | 2284 (3.05) | 2919 (3.90) | 6824 (9.12) | 2646 (3.54) |
-| turbine_blade | 0.001 mm | 804 |  | 2339 (2.91) | 2933 (3.65) | 6823 (8.49) | 2776 (3.45) |
+| impeller_hub | 0.001 mm | 1514 | 2038 (1.35) | 2190 (1.45) | 2506 (1.66) | 3108 (2.05) | 1573 (1.04) |
+| turbine_blade | 0.1 mm | 729 | 846 (1.16) | 2272 (3.12) | 2918 (4.00) | 6824 (9.36) | 2645 (3.63) |
+| turbine_blade | 0.013 mm | 748 | 899 (1.20) | 2284 (3.05) | 2919 (3.90) | 6824 (9.12) | 2646 (3.54) |
+| turbine_blade | 0.001 mm | 804 | 989 (1.23) | 2339 (2.91) | 2933 (3.65) | 6823 (8.49) | 2776 (3.45) |
 
 With the slower linear axes (`slow_linear_axes.json`):
 
@@ -124,7 +124,7 @@ All measures of the same runs are in [results/table.md](results/table.md) and [r
 
 Beyond the times, these tables show:
 
-- **Axis jerk.** The jerk of NEVOS exceeds the axis limit: its peaks are 1.9 to 2.8 times the limit, and the worst axis is over it in 2 to 21 % of the cycles. With its jerk limits lowered to 0.357 it stays below the limit of every axis (at most 0.87 of it) and takes 1.30 to 1.33 times as long as with the full limits; this was run for three of the nine cases. scurvemod stays within the jerk limit of every axis in all runs. tpnext goes over it only in isolated cycles: in at most 49 cycles of a run on any axis, with peaks up to 10.2 times the limit. With the mainline jerk-limited planner the axis jerk peaks at 22 to 44 times the limit. The default planner has no jerk limit.
+- **Axis jerk.** The jerk of NEVOS exceeds the axis limit: its peaks are 1.9 to 2.8 times the limit, and the worst axis is over it in 2 to 21 % of the cycles. These are measured values, not a guaranteed bound: the jerk of accelerating along the path, the jerk of the curve, the interaction of the two and the transitions between moves are each held to the limit, their sum is not limited. With the machine's own limits this is almost only on B and C, X, Y and Z are over the limit in at most 1.7 % of the cycles; with the slower linear axes Y is over it in up to 11.6 % of them. With its jerk limits lowered to 0.357 NEVOS takes 1.16 to 1.37 times as long as with the full limits. It then stays below the limit of every axis, except in `turbine_blade` at 0.1 mm, where C is over it in 24 of 846474 cycles, by up to 6 %. In every run it is still faster than tpnext, scurvemod and the mainline jerk-limited planner; the default planner is faster than it on `impeller_hub`. scurvemod stays within the jerk limit of every axis in all runs. tpnext goes over it only in isolated cycles: in at most 49 cycles of a run on any axis, with peaks up to 10.2 times the limit. With the mainline jerk-limited planner the axis jerk peaks at 22 to 44 times the limit. The default planner has no jerk limit.
 - **Path deviation.** NEVOS, tpnext and scurvemod stay within the path tolerance in all runs. NEVOS uses more of it: on average the other two are closer to the path. The mainline planners go over the tolerance in some runs, up to 2.0 times it.
 - **Evenness.** NEVOS has fewer slowdowns than the LinuxCNC planners in every run. Its speed differs less between neighbouring passes on the two blades; on `impeller_hub` it differs slightly more than with tpnext, and in most runs more than with scurvemod and the default planner.
 - **Tool direction.** In 99.9 % of the cycles tpnext is within the tool direction tolerance. So is NEVOS, except in `impeller_hub` at 0.001 mm, where it is at 1.01 and, with the slower axes, 1.06 times the tolerance. scurvemod and the default planner, which are not given this tolerance, are at up to 1.8 and 1.3 times it. In single places the deviation is larger with every controller: in `impeller_blade` at 0.001 mm it reaches 0.7° (14 times the tolerance), with scurvemod 1.2°.
@@ -141,7 +141,7 @@ Beyond the times, these tables show:
 | Axis acceleration, axis jerk | The largest value of any axis, as a multiple of its limit. Taken from the differences of the commanded positions of successive cycles |
 | Cycles over the jerk limit | Share of all cycles, for the axis with the most |
 
-The JSON files give speed, acceleration and jerk for each axis (`max`, `p999` for 99.9 % of the cycles, `cycles_over`, `places_over`), the deviations with the program line of the largest one, and the time spent on cuts and links, with and without rotary motion, on short and long moves. "Slowdowns" and "speed difference" were not measured for "NEVOS, lower jerk limit".
+The JSON files give speed, acceleration and jerk for each axis (`max`, `p999` for 99.9 % of the cycles, `cycles_over`, `places_over`), the deviations with the program line of the largest one, and the time spent on cuts and links, with and without rotary motion, on short and long moves.
 
 ## Limits of the comparison
 

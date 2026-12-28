@@ -180,5 +180,15 @@
    "time_at_feed_s": 0.00036142857142944457,
    "time_s": 0.076
   }
+ },
+ "slowdowns_per_metre": 73.39671210980698,
+ "pass_speed_difference_percent": {
+  "mean": 7.686205278281266,
+  "median": 2.216036336084493,
+  "p95": 32.49572762053403,
+  "p99": 83.65340460509962,
+  "share_over_20": 9.462650311561731,
+  "pairs": 265116,
+  "share_of_places_with_a_neighbour": 0.9854953943602287
  }
 }
