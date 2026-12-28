@@ -1,0 +1,11 @@
+{
+ "cycle_ms": 1.0,
+ "tool_length": 100.0,
+ "axes": {
+  "X": {"velocity": 700.0, "acceleration": 5000.0, "jerk": 50000.0},
+  "Y": {"velocity": 700.0, "acceleration": 5000.0, "jerk": 50000.0},
+  "Z": {"velocity": 700.0, "acceleration": 5000.0, "jerk": 50000.0},
+  "B": {"velocity": 180.0, "acceleration": 1200.0, "jerk": 12000.0},
+  "C": {"velocity": 180.0, "acceleration": 1200.0, "jerk": 12000.0}
+ }
+}

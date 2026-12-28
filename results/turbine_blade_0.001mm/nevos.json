@@ -1,0 +1,187 @@
+{
+ "setting": {
+  "controller": "NEVOS 1.5.0",
+  "path_tolerance_mm": 0.001,
+  "direction_tolerance_deg": 0.05
+ },
+ "time_s": 803.716,
+ "cycles": 803716,
+ "first_cycle": 7411,
+ "path_mm": 17462.38344033623,
+ "blocks": 58364,
+ "path_deviation_mm": {
+  "max": 0.0009843662876596155,
+  "p999": 0.0008776059990835042,
+  "mean": 0.00024723187776809713,
+  "line_of_max": 55691,
+  "max_in_rapids": 0.0
+ },
+ "point_deviation_mm": {
+  "max": 0.0009971065593928096,
+  "p999": 0.000960468769438324,
+  "line_of_max": 57794
+ },
+ "direction_deviation_deg": {
+  "max": 0.13526360349954708,
+  "p999": 0.04567322331701011,
+  "line_of_max": 58267,
+  "max_at_nearest_point": 0.13538754434157235,
+  "p999_at_nearest_point": 0.04637618811191478
+ },
+ "tip_speed_max_mm_s": 413.102107893792,
+ "axes": {
+  "X": {
+   "velocity": {
+    "max": 0.2060199581598405,
+    "p999": 0.1472107809115752,
+    "cycles_over": 0,
+    "places_over": 0
+   },
+   "acceleration": {
+    "max": 0.329220843381961,
+    "p999": 0.16705178043943336,
+    "cycles_over": 0,
+    "places_over": 0,
+    "places": []
+   },
+   "jerk": {
+    "max": 1.4371177358185605,
+    "p999": 0.6773373940143291,
+    "cycles_over": 94,
+    "places_over": 35
+   }
+  },
+  "Y": {
+   "velocity": {
+    "max": 0.2113409272461908,
+    "p999": 0.12699667533312511,
+    "cycles_over": 0,
+    "places_over": 0
+   },
+   "acceleration": {
+    "max": 0.36307328155089635,
+    "p999": 0.1367309089940428,
+    "cycles_over": 0,
+    "places_over": 0,
+    "places": []
+   },
+   "jerk": {
+    "max": 1.5310667548362744,
+    "p999": 0.6813590021442594,
+    "cycles_over": 124,
+    "places_over": 24
+   }
+  },
+  "Z": {
+   "velocity": {
+    "max": 0.5831181622774092,
+    "p999": 0.5564147098062714,
+    "cycles_over": 0,
+    "places_over": 0
+   },
+   "acceleration": {
+    "max": 0.893962757686495,
+    "p999": 0.7775628674347865,
+    "cycles_over": 0,
+    "places_over": 0,
+    "places": []
+   },
+   "jerk": {
+    "max": 1.7367595066275496,
+    "p999": 1.0000112740976874,
+    "cycles_over": 498,
+    "places_over": 61
+   }
+  },
+  "B": {
+   "velocity": {
+    "max": 0.4220272521271242,
+    "p999": 0.351152554032797,
+    "cycles_over": 0,
+    "places_over": 0
+   },
+   "acceleration": {
+    "max": 0.7847762723341608,
+    "p999": 0.54058595648033,
+    "cycles_over": 0,
+    "places_over": 0,
+    "places": []
+   },
+   "jerk": {
+    "max": 2.3068852718447865,
+    "p999": 1.3143521833581426,
+    "cycles_over": 19570,
+    "places_over": 1461
+   }
+  },
+  "C": {
+   "velocity": {
+    "max": 0.9999999917959536,
+    "p999": 0.9999995648936925,
+    "cycles_over": 0,
+    "places_over": 0
+   },
+   "acceleration": {
+    "max": 0.9993687005286725,
+    "p999": 0.9894297913130383,
+    "cycles_over": 0,
+    "places_over": 0,
+    "places": []
+   },
+   "jerk": {
+    "max": 2.4135891483941427,
+    "p999": 1.942644448718048,
+    "cycles_over": 158601,
+    "places_over": 6506
+   }
+  }
+ },
+ "time_by_block": {
+  "cut, B C turning, 0.5 mm or longer": {
+   "blocks": 12755,
+   "path_mm": 9688.890485411255,
+   "time_at_feed_s": 193.77780970822508,
+   "time_s": 225.727
+  },
+  "cut, 0.5 mm or longer": {
+   "blocks": 11,
+   "path_mm": 98.73250425834244,
+   "time_at_feed_s": 5.899342321820603,
+   "time_s": 6.4110000000000005
+  },
+  "cut, shorter than 0.5 mm": {
+   "blocks": 35,
+   "path_mm": 8.048167530496404,
+   "time_at_feed_s": 0.1609633506099281,
+   "time_s": 0.961
+  },
+  "cut, B C turning, shorter than 0.5 mm": {
+   "blocks": 45480,
+   "path_mm": 5634.804849555589,
+   "time_at_feed_s": 112.69609699111177,
+   "time_s": 549.833
+  },
+  "link, 0.5 mm or longer": {
+   "blocks": 48,
+   "path_mm": 1696.9997724150053,
+   "time_at_feed_s": 2.424285389164293,
+   "time_s": 11.253
+  },
+  "link, B C turning, 0.5 mm or longer": {
+   "blocks": 34,
+   "path_mm": 334.9076611655437,
+   "time_at_feed_s": 0.4784395159507767,
+   "time_s": 9.531
+  }
+ },
+ "slowdowns_per_metre": 51.84570717544587,
+ "pass_speed_difference_percent": {
+  "mean": 4.914683234610719,
+  "median": 0.7445457160234883,
+  "p95": 20.310752843730654,
+  "p99": 63.153583659975446,
+  "share_over_20": 5.124359292058482,
+  "pairs": 153346,
+  "share_of_places_with_a_neighbour": 0.9937914765657404
+ }
+}

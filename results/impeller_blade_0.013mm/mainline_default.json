@@ -1,0 +1,1379 @@
+{
+ "setting": {
+  "planner_type": 0,
+  "path_tolerance_mm": 0.012915496650148843,
+  "direction_tolerance_deg": 0.17969068319023138,
+  "p_share": 0.5,
+  "q_share": 0.5
+ },
+ "time_s": 5739.74,
+ "cycles": 5739740,
+ "first_cycle": 703,
+ "path_mm": 79283.20252510543,
+ "blocks": 139285,
+ "path_deviation_mm": {
+  "max": 0.0176344632061024,
+  "p999": 0.006575192362994762,
+  "mean": 0.0005092146730632783,
+  "line_of_max": 94482,
+  "max_in_rapids": 0.0
+ },
+ "point_deviation_mm": {
+  "max": 0.01920541786095043,
+  "p999": 0.01666630311157205,
+  "line_of_max": 5756
+ },
+ "direction_deviation_deg": {
+  "max": 0.37681488250590356,
+  "p999": 0.06418195047431499,
+  "line_of_max": 83763,
+  "max_at_nearest_point": 0.6878017891260884,
+  "p999_at_nearest_point": 0.13898203572827014
+ },
+ "tip_speed_max_mm_s": 445.3058064199937,
+ "axes": {
+  "X": {
+   "velocity": {
+    "max": 0.3791879653073238,
+    "p999": 0.23117135091542146,
+    "cycles_over": 0,
+    "places_over": 0
+   },
+   "acceleration": {
+    "max": 0.9778201511402074,
+    "p999": 0.677655901179719,
+    "cycles_over": 0,
+    "places_over": 0,
+    "places": []
+   },
+   "jerk": {
+    "max": 56.81473784029833,
+    "p999": 17.81720982937169,
+    "cycles_over": 438390,
+    "places_over": 75190
+   }
+  },
+  "Y": {
+   "velocity": {
+    "max": 0.2953261160121201,
+    "p999": 0.11405018909939507,
+    "cycles_over": 0,
+    "places_over": 0
+   },
+   "acceleration": {
+    "max": 1.0279624773204432,
+    "p999": 0.5521387325688852,
+    "cycles_over": 13,
+    "places_over": 4,
+    "places": [
+     {
+      "line": 13506,
+      "cycle": 512405,
+      "cycles_over": 3,
+      "share": 1.0064975749571659
+     },
+     {
+      "line": 14666,
+      "cycle": 558664,
+      "cycles_over": 3,
+      "share": 1.0061406068217593
+     },
+     {
+      "line": 14945,
+      "cycle": 569833,
+      "cycles_over": 4,
+      "share": 1.0279624773204432
+     },
+     {
+      "line": 15791,
+      "cycle": 603631,
+      "cycles_over": 3,
+      "share": 1.0018669235961397
+     }
+    ]
+   },
+   "jerk": {
+    "max": 60.42146437408746,
+    "p999": 22.380643590572994,
+    "cycles_over": 575315,
+    "places_over": 93728
+   }
+  },
+  "Z": {
+   "velocity": {
+    "max": 0.6361511519032247,
+    "p999": 0.43267022989297627,
+    "cycles_over": 0,
+    "places_over": 0
+   },
+   "acceleration": {
+    "max": 1.133110538847859,
+    "p999": 1.0000000000047748,
+    "cycles_over": 669,
+    "places_over": 193,
+    "places": [
+     {
+      "line": 439,
+      "cycle": 14097,
+      "cycles_over": 3,
+      "share": 1.0098528970388543
+     },
+     {
+      "line": 538,
+      "cycle": 17551,
+      "cycles_over": 3,
+      "share": 1.0191317566750513
+     },
+     {
+      "line": 649,
+      "cycle": 20750,
+      "cycles_over": 6,
+      "share": 1.051482768934875
+     },
+     {
+      "line": 811,
+      "cycle": 26880,
+      "cycles_over": 6,
+      "share": 1.0531843555725118
+     },
+     {
+      "line": 977,
+      "cycle": 33349,
+      "cycles_over": 6,
+      "share": 1.0500806419486253
+     },
+     {
+      "line": 1170,
+      "cycle": 40401,
+      "cycles_over": 6,
+      "share": 1.0505584080476638
+     },
+     {
+      "line": 1357,
+      "cycle": 47597,
+      "cycles_over": 6,
+      "share": 1.0477884449244357
+     },
+     {
+      "line": 1358,
+      "cycle": 48265,
+      "cycles_over": 2,
+      "share": 1.0121481091715623
+     },
+     {
+      "line": 1548,
+      "cycle": 54744,
+      "cycles_over": 7,
+      "share": 1.0474750453624893
+     },
+     {
+      "line": 1549,
+      "cycle": 55412,
+      "cycles_over": 1,
+      "share": 1.00332427970784
+     },
+     {
+      "line": 1755,
+      "cycle": 62275,
+      "cycles_over": 6,
+      "share": 1.0462201481288957
+     },
+     {
+      "line": 1756,
+      "cycle": 62942,
+      "cycles_over": 1,
+      "share": 1.0040810357651253
+     },
+     {
+      "line": 1962,
+      "cycle": 70282,
+      "cycles_over": 3,
+      "share": 1.0416584028860143
+     },
+     {
+      "line": 2141,
+      "cycle": 76203,
+      "cycles_over": 3,
+      "share": 1.0321330391519723
+     },
+     {
+      "line": 2316,
+      "cycle": 81951,
+      "cycles_over": 3,
+      "share": 1.0358421422694164
+     },
+     {
+      "line": 2497,
+      "cycle": 87953,
+      "cycles_over": 4,
+      "share": 1.0368940576938712
+     },
+     {
+      "line": 2674,
+      "cycle": 94055,
+      "cycles_over": 3,
+      "share": 1.04199489906307
+     },
+     {
+      "line": 2853,
+      "cycle": 100144,
+      "cycles_over": 4,
+      "share": 1.1060233946068365
+     },
+     {
+      "line": 3031,
+      "cycle": 106107,
+      "cycles_over": 3,
+      "share": 1.0875610532593782
+     },
+     {
+      "line": 3207,
+      "cycle": 112127,
+      "cycles_over": 4,
+      "share": 1.098214813370646
+     },
+     {
+      "line": 3386,
+      "cycle": 118288,
+      "cycles_over": 4,
+      "share": 1.0911933226481096
+     },
+     {
+      "line": 3560,
+      "cycle": 124452,
+      "cycles_over": 3,
+      "share": 1.0246510285895738
+     },
+     {
+      "line": 3617,
+      "cycle": 127431,
+      "cycles_over": 4,
+      "share": 1.0898944073517214
+     },
+     {
+      "line": 3799,
+      "cycle": 133806,
+      "cycles_over": 2,
+      "share": 1.0213822721993893
+     },
+     {
+      "line": 3863,
+      "cycle": 136993,
+      "cycles_over": 4,
+      "share": 1.0723651214220808
+     },
+     {
+      "line": 4051,
+      "cycle": 143670,
+      "cycles_over": 3,
+      "share": 1.0837715240967327
+     },
+     {
+      "line": 4115,
+      "cycle": 147074,
+      "cycles_over": 4,
+      "share": 1.0931352549249596
+     },
+     {
+      "line": 4303,
+      "cycle": 153590,
+      "cycles_over": 3,
+      "share": 1.0950158088775197
+     },
+     {
+      "line": 4372,
+      "cycle": 157275,
+      "cycles_over": 4,
+      "share": 1.0808664276567015
+     },
+     {
+      "line": 4557,
+      "cycle": 163743,
+      "cycles_over": 4,
+      "share": 1.0922174102205418
+     },
+     {
+      "line": 4655,
+      "cycle": 168753,
+      "cycles_over": 4,
+      "share": 1.0614677528110406
+     },
+     {
+      "line": 4839,
+      "cycle": 175281,
+      "cycles_over": 4,
+      "share": 1.1118654710628562
+     },
+     {
+      "line": 4925,
+      "cycle": 179220,
+      "cycles_over": 4,
+      "share": 1.079965729138621
+     },
+     {
+      "line": 5109,
+      "cycle": 185777,
+      "cycles_over": 4,
+      "share": 1.1138622606466697
+     },
+     {
+      "line": 5200,
+      "cycle": 189770,
+      "cycles_over": 4,
+      "share": 1.089803223447916
+     },
+     {
+      "line": 5386,
+      "cycle": 196356,
+      "cycles_over": 4,
+      "share": 1.118997049783843
+     },
+     {
+      "line": 5484,
+      "cycle": 200389,
+      "cycles_over": 4,
+      "share": 1.0749858873396079
+     },
+     {
+      "line": 5670,
+      "cycle": 207018,
+      "cycles_over": 4,
+      "share": 1.1162467018266398
+     },
+     {
+      "line": 5758,
+      "cycle": 210825,
+      "cycles_over": 4,
+      "share": 1.0655507246809748
+     },
+     {
+      "line": 5949,
+      "cycle": 217623,
+      "cycles_over": 4,
+      "share": 1.133110538847859
+     },
+     {
+      "line": 6047,
+      "cycle": 221736,
+      "cycles_over": 4,
+      "share": 1.0697740124413713
+     },
+     {
+      "line": 6240,
+      "cycle": 228551,
+      "cycles_over": 4,
+      "share": 1.1265305120559788
+     },
+     {
+      "line": 6340,
+      "cycle": 232682,
+      "cycles_over": 4,
+      "share": 1.0556050622568591
+     },
+     {
+      "line": 6514,
+      "cycle": 239108,
+      "cycles_over": 4,
+      "share": 1.122686951777041
+     },
+     {
+      "line": 6629,
+      "cycle": 243580,
+      "cycles_over": 4,
+      "share": 1.0549392331569152
+     },
+     {
+      "line": 6810,
+      "cycle": 250035,
+      "cycles_over": 4,
+      "share": 1.117930981945392
+     },
+     {
+      "line": 6909,
+      "cycle": 253945,
+      "cycles_over": 4,
+      "share": 1.0561418252308385
+     },
+     {
+      "line": 7081,
+      "cycle": 260431,
+      "cycles_over": 4,
+      "share": 1.10221488327511
+     },
+     {
+      "line": 7194,
+      "cycle": 265004,
+      "cycles_over": 4,
+      "share": 1.0629399913455018
+     },
+     {
+      "line": 7370,
+      "cycle": 271555,
+      "cycles_over": 3,
+      "share": 1.0940024260804648
+     },
+     {
+      "line": 7489,
+      "cycle": 276145,
+      "cycles_over": 4,
+      "share": 1.0579478623355953
+     },
+     {
+      "line": 7657,
+      "cycle": 282617,
+      "cycles_over": 4,
+      "share": 1.1168809927369239
+     },
+     {
+      "line": 7778,
+      "cycle": 287420,
+      "cycles_over": 4,
+      "share": 1.0528992270195658
+     },
+     {
+      "line": 7956,
+      "cycle": 294030,
+      "cycles_over": 4,
+      "share": 1.0938425745791847
+     },
+     {
+      "line": 8075,
+      "cycle": 298783,
+      "cycles_over": 4,
+      "share": 1.0333245823801462
+     },
+     {
+      "line": 8256,
+      "cycle": 305463,
+      "cycles_over": 4,
+      "share": 1.100296902504283
+     },
+     {
+      "line": 8362,
+      "cycle": 309797,
+      "cycles_over": 3,
+      "share": 1.0282894533645504
+     },
+     {
+      "line": 8532,
+      "cycle": 316313,
+      "cycles_over": 4,
+      "share": 1.0960937476482968
+     },
+     {
+      "line": 8646,
+      "cycle": 321281,
+      "cycles_over": 4,
+      "share": 1.0533571960706922
+     },
+     {
+      "line": 8834,
+      "cycle": 328222,
+      "cycles_over": 4,
+      "share": 1.1038936757671536
+     },
+     {
+      "line": 8945,
+      "cycle": 332773,
+      "cycles_over": 3,
+      "share": 1.035815725904854
+     },
+     {
+      "line": 9135,
+      "cycle": 339801,
+      "cycles_over": 4,
+      "share": 1.1073086143170485
+     },
+     {
+      "line": 9247,
+      "cycle": 344401,
+      "cycles_over": 3,
+      "share": 1.040161405961726
+     },
+     {
+      "line": 9415,
+      "cycle": 350955,
+      "cycles_over": 4,
+      "share": 1.114854273177457
+     },
+     {
+      "line": 9530,
+      "cycle": 355992,
+      "cycles_over": 3,
+      "share": 1.0402591557749474
+     },
+     {
+      "line": 9702,
+      "cycle": 362664,
+      "cycles_over": 4,
+      "share": 1.1062485061756888
+     },
+     {
+      "line": 9817,
+      "cycle": 367329,
+      "cycles_over": 3,
+      "share": 1.023306445512162
+     },
+     {
+      "line": 9993,
+      "cycle": 374075,
+      "cycles_over": 3,
+      "share": 1.1042739499885101
+     },
+     {
+      "line": 10115,
+      "cycle": 379076,
+      "cycles_over": 4,
+      "share": 1.0292357247664086
+     },
+     {
+      "line": 10283,
+      "cycle": 385641,
+      "cycles_over": 4,
+      "share": 1.1214408073612958
+     },
+     {
+      "line": 10403,
+      "cycle": 390389,
+      "cycles_over": 3,
+      "share": 1.0252568165867615
+     },
+     {
+      "line": 10581,
+      "cycle": 397168,
+      "cycles_over": 4,
+      "share": 1.1132788838381202
+     },
+     {
+      "line": 10697,
+      "cycle": 401919,
+      "cycles_over": 4,
+      "share": 1.0213385916728157
+     },
+     {
+      "line": 10868,
+      "cycle": 408548,
+      "cycles_over": 4,
+      "share": 1.0984632677860873
+     },
+     {
+      "line": 10992,
+      "cycle": 413524,
+      "cycles_over": 3,
+      "share": 1.0296669040769757
+     },
+     {
+      "line": 11162,
+      "cycle": 420078,
+      "cycles_over": 4,
+      "share": 1.110726855048938
+     },
+     {
+      "line": 11283,
+      "cycle": 425312,
+      "cycles_over": 3,
+      "share": 1.0345600396362897
+     },
+     {
+      "line": 11454,
+      "cycle": 431960,
+      "cycles_over": 4,
+      "share": 1.1112990847607307
+     },
+     {
+      "line": 11575,
+      "cycle": 437232,
+      "cycles_over": 4,
+      "share": 1.0202965756093363
+     },
+     {
+      "line": 11750,
+      "cycle": 443997,
+      "cycles_over": 4,
+      "share": 1.100579564160853
+     },
+     {
+      "line": 11871,
+      "cycle": 448799,
+      "cycles_over": 3,
+      "share": 1.0281150060507116
+     },
+     {
+      "line": 12047,
+      "cycle": 455504,
+      "cycles_over": 4,
+      "share": 1.1025920265552713
+     },
+     {
+      "line": 12171,
+      "cycle": 460627,
+      "cycles_over": 4,
+      "share": 1.032493436440518
+     },
+     {
+      "line": 12346,
+      "cycle": 467302,
+      "cycles_over": 4,
+      "share": 1.0954849195456973
+     },
+     {
+      "line": 12468,
+      "cycle": 472381,
+      "cycles_over": 3,
+      "share": 1.019557481282618
+     },
+     {
+      "line": 12642,
+      "cycle": 479047,
+      "cycles_over": 4,
+      "share": 1.0934847951006077
+     },
+     {
+      "line": 12767,
+      "cycle": 484056,
+      "cycles_over": 3,
+      "share": 1.0160985496185049
+     },
+     {
+      "line": 12940,
+      "cycle": 490714,
+      "cycles_over": 3,
+      "share": 1.0793483576605922
+     },
+     {
+      "line": 13064,
+      "cycle": 495788,
+      "cycles_over": 3,
+      "share": 1.0151764589124923
+     },
+     {
+      "line": 13231,
+      "cycle": 502322,
+      "cycles_over": 3,
+      "share": 1.0834311748681102
+     },
+     {
+      "line": 13360,
+      "cycle": 507468,
+      "cycles_over": 3,
+      "share": 1.0238169736027203
+     },
+     {
+      "line": 13531,
+      "cycle": 514069,
+      "cycles_over": 3,
+      "share": 1.0685482672897706
+     },
+     {
+      "line": 13657,
+      "cycle": 519226,
+      "cycles_over": 3,
+      "share": 1.0213689273030013
+     },
+     {
+      "line": 13826,
+      "cycle": 525779,
+      "cycles_over": 4,
+      "share": 1.0760259535942396
+     },
+     {
+      "line": 13950,
+      "cycle": 530801,
+      "cycles_over": 3,
+      "share": 1.0269961173150932
+     },
+     {
+      "line": 14117,
+      "cycle": 537295,
+      "cycles_over": 4,
+      "share": 1.0661208871908912
+     },
+     {
+      "line": 14241,
+      "cycle": 542510,
+      "cycles_over": 3,
+      "share": 1.0211312219780666
+     },
+     {
+      "line": 14398,
+      "cycle": 548716,
+      "cycles_over": 3,
+      "share": 1.064364146154162
+     },
+     {
+      "line": 14530,
+      "cycle": 554022,
+      "cycles_over": 3,
+      "share": 1.0228578617017092
+     },
+     {
+      "line": 14689,
+      "cycle": 560248,
+      "cycles_over": 4,
+      "share": 1.0674911712641233
+     },
+     {
+      "line": 14819,
+      "cycle": 565491,
+      "cycles_over": 4,
+      "share": 1.0193648648140652
+     },
+     {
+      "line": 14968,
+      "cycle": 571406,
+      "cycles_over": 3,
+      "share": 1.0557810403241774
+     },
+     {
+      "line": 15097,
+      "cycle": 576649,
+      "cycles_over": 4,
+      "share": 1.018299230173625
+     },
+     {
+      "line": 15250,
+      "cycle": 582720,
+      "cycles_over": 3,
+      "share": 1.0638136066575044
+     },
+     {
+      "line": 15379,
+      "cycle": 587927,
+      "cycles_over": 3,
+      "share": 1.0177739497521543
+     },
+     {
+      "line": 15534,
+      "cycle": 593959,
+      "cycles_over": 3,
+      "share": 1.051796937696281
+     },
+     {
+      "line": 15663,
+      "cycle": 599134,
+      "cycles_over": 3,
+      "share": 1.0239466215864468
+     },
+     {
+      "line": 15814,
+      "cycle": 605179,
+      "cycles_over": 3,
+      "share": 1.054514740891932
+     },
+     {
+      "line": 15950,
+      "cycle": 610669,
+      "cycles_over": 3,
+      "share": 1.022927012510877
+     },
+     {
+      "line": 16098,
+      "cycle": 616496,
+      "cycles_over": 3,
+      "share": 1.0526899632054665
+     },
+     {
+      "line": 16235,
+      "cycle": 622047,
+      "cycles_over": 4,
+      "share": 1.0207329488878258
+     },
+     {
+      "line": 16383,
+      "cycle": 627900,
+      "cycles_over": 3,
+      "share": 1.0429352147895088
+     },
+     {
+      "line": 16511,
+      "cycle": 633174,
+      "cycles_over": 3,
+      "share": 1.0402140426549522
+     },
+     {
+      "line": 16664,
+      "cycle": 639223,
+      "cycles_over": 3,
+      "share": 1.0520884266099984
+     },
+     {
+      "line": 16796,
+      "cycle": 644488,
+      "cycles_over": 3,
+      "share": 1.012585110018449
+     },
+     {
+      "line": 16943,
+      "cycle": 650345,
+      "cycles_over": 3,
+      "share": 1.051783834213893
+     },
+     {
+      "line": 17075,
+      "cycle": 655652,
+      "cycles_over": 3,
+      "share": 1.016491482542392
+     },
+     {
+      "line": 17227,
+      "cycle": 661693,
+      "cycles_over": 3,
+      "share": 1.0470545313694402
+     },
+     {
+      "line": 17364,
+      "cycle": 667066,
+      "cycles_over": 4,
+      "share": 1.0230963281287586
+     },
+     {
+      "line": 17513,
+      "cycle": 672978,
+      "cycles_over": 3,
+      "share": 1.041485065326242
+     },
+     {
+      "line": 17654,
+      "cycle": 679009,
+      "cycles_over": 3,
+      "share": 1.0215098919161392
+     },
+     {
+      "line": 17802,
+      "cycle": 684930,
+      "cycles_over": 3,
+      "share": 1.0489779683553024
+     },
+     {
+      "line": 17939,
+      "cycle": 690888,
+      "cycles_over": 3,
+      "share": 1.0131315408955288
+     },
+     {
+      "line": 18084,
+      "cycle": 696736,
+      "cycles_over": 3,
+      "share": 1.0514548451055816
+     },
+     {
+      "line": 18221,
+      "cycle": 702221,
+      "cycles_over": 3,
+      "share": 1.0191375504604139
+     },
+     {
+      "line": 18371,
+      "cycle": 708255,
+      "cycles_over": 4,
+      "share": 1.0389096834614975
+     },
+     {
+      "line": 18508,
+      "cycle": 713750,
+      "cycles_over": 3,
+      "share": 1.0306886922052172
+     },
+     {
+      "line": 18659,
+      "cycle": 719735,
+      "cycles_over": 4,
+      "share": 1.042012401245529
+     },
+     {
+      "line": 18795,
+      "cycle": 725157,
+      "cycles_over": 3,
+      "share": 1.0116686580147416
+     },
+     {
+      "line": 18941,
+      "cycle": 731028,
+      "cycles_over": 4,
+      "share": 1.0450404224371823
+     },
+     {
+      "line": 19081,
+      "cycle": 736433,
+      "cycles_over": 3,
+      "share": 1.0250560990129998
+     },
+     {
+      "line": 19225,
+      "cycle": 742247,
+      "cycles_over": 4,
+      "share": 1.0348646766033198
+     },
+     {
+      "line": 19363,
+      "cycle": 747670,
+      "cycles_over": 3,
+      "share": 1.0374533872237635
+     },
+     {
+      "line": 19507,
+      "cycle": 753536,
+      "cycles_over": 4,
+      "share": 1.0402955021078242
+     },
+     {
+      "line": 19646,
+      "cycle": 759381,
+      "cycles_over": 4,
+      "share": 1.026593120968755
+     },
+     {
+      "line": 19790,
+      "cycle": 765235,
+      "cycles_over": 4,
+      "share": 1.0492777746350157
+     },
+     {
+      "line": 19924,
+      "cycle": 770946,
+      "cycles_over": 4,
+      "share": 1.025029474547523
+     },
+     {
+      "line": 20071,
+      "cycle": 776835,
+      "cycles_over": 3,
+      "share": 1.0331211114674943
+     },
+     {
+      "line": 20208,
+      "cycle": 782628,
+      "cycles_over": 4,
+      "share": 1.0327892896583535
+     },
+     {
+      "line": 20497,
+      "cycle": 794201,
+      "cycles_over": 3,
+      "share": 1.023606041360381
+     },
+     {
+      "line": 20773,
+      "cycle": 805216,
+      "cycles_over": 4,
+      "share": 1.0223111137747765
+     },
+     {
+      "line": 21059,
+      "cycle": 816433,
+      "cycles_over": 4,
+      "share": 1.0138367665774695
+     },
+     {
+      "line": 21336,
+      "cycle": 827545,
+      "cycles_over": 3,
+      "share": 1.0349132560179441
+     },
+     {
+      "line": 21610,
+      "cycle": 838465,
+      "cycles_over": 3,
+      "share": 1.0207167089731684
+     },
+     {
+      "line": 21887,
+      "cycle": 849385,
+      "cycles_over": 4,
+      "share": 1.0408075821800367
+     },
+     {
+      "line": 22161,
+      "cycle": 860218,
+      "cycles_over": 4,
+      "share": 1.0252116475214734
+     },
+     {
+      "line": 22428,
+      "cycle": 870853,
+      "cycles_over": 3,
+      "share": 1.0174656262250892
+     },
+     {
+      "line": 22696,
+      "cycle": 881571,
+      "cycles_over": 4,
+      "share": 1.038053088367974
+     },
+     {
+      "line": 22976,
+      "cycle": 892502,
+      "cycles_over": 4,
+      "share": 1.0278807681373792
+     },
+     {
+      "line": 23247,
+      "cycle": 903435,
+      "cycles_over": 3,
+      "share": 1.0148717686803366
+     },
+     {
+      "line": 23522,
+      "cycle": 914415,
+      "cycles_over": 3,
+      "share": 1.022214056717985
+     },
+     {
+      "line": 23803,
+      "cycle": 925307,
+      "cycles_over": 4,
+      "share": 1.0136417208229886
+     },
+     {
+      "line": 24078,
+      "cycle": 936030,
+      "cycles_over": 3,
+      "share": 1.0250588529373772
+     },
+     {
+      "line": 24359,
+      "cycle": 946797,
+      "cycles_over": 2,
+      "share": 1.005935728827012
+     },
+     {
+      "line": 24637,
+      "cycle": 957632,
+      "cycles_over": 3,
+      "share": 1.024054184622969
+     },
+     {
+      "line": 24908,
+      "cycle": 968183,
+      "cycles_over": 3,
+      "share": 1.0106625699563665
+     },
+     {
+      "line": 25182,
+      "cycle": 978816,
+      "cycles_over": 3,
+      "share": 1.0186482703460342
+     },
+     {
+      "line": 25458,
+      "cycle": 989682,
+      "cycles_over": 3,
+      "share": 1.0232956600873422
+     },
+     {
+      "line": 25724,
+      "cycle": 1000292,
+      "cycles_over": 3,
+      "share": 1.0161487007053438
+     },
+     {
+      "line": 25992,
+      "cycle": 1010873,
+      "cycles_over": 3,
+      "share": 1.0210863707754925
+     },
+     {
+      "line": 26263,
+      "cycle": 1021536,
+      "cycles_over": 3,
+      "share": 1.0157557751512059
+     },
+     {
+      "line": 26524,
+      "cycle": 1032014,
+      "cycles_over": 3,
+      "share": 1.0157577113119487
+     },
+     {
+      "line": 26785,
+      "cycle": 1042451,
+      "cycles_over": 3,
+      "share": 1.0279363210258907
+     },
+     {
+      "line": 27035,
+      "cycle": 1052768,
+      "cycles_over": 3,
+      "share": 1.013942485300845
+     },
+     {
+      "line": 27299,
+      "cycle": 1063299,
+      "cycles_over": 3,
+      "share": 1.026397222790365
+     },
+     {
+      "line": 27554,
+      "cycle": 1073654,
+      "cycles_over": 3,
+      "share": 1.0184495680732653
+     },
+     {
+      "line": 27813,
+      "cycle": 1084050,
+      "cycles_over": 3,
+      "share": 1.012256308129622
+     },
+     {
+      "line": 28061,
+      "cycle": 1094154,
+      "cycles_over": 3,
+      "share": 1.0059141164020957
+     },
+     {
+      "line": 28317,
+      "cycle": 1104417,
+      "cycles_over": 4,
+      "share": 1.0236803329917166
+     },
+     {
+      "line": 28567,
+      "cycle": 1114587,
+      "cycles_over": 4,
+      "share": 1.023107612920171
+     },
+     {
+      "line": 28819,
+      "cycle": 1124789,
+      "cycles_over": 3,
+      "share": 1.0157151114214003
+     },
+     {
+      "line": 29076,
+      "cycle": 1135013,
+      "cycles_over": 3,
+      "share": 1.0113489982614965
+     },
+     {
+      "line": 29333,
+      "cycle": 1145161,
+      "cycles_over": 3,
+      "share": 1.0151219844487969
+     },
+     {
+      "line": 29586,
+      "cycle": 1155234,
+      "cycles_over": 3,
+      "share": 1.0132740307000176
+     },
+     {
+      "line": 29839,
+      "cycle": 1165335,
+      "cycles_over": 4,
+      "share": 1.0213840911177385
+     },
+     {
+      "line": 30096,
+      "cycle": 1175468,
+      "cycles_over": 3,
+      "share": 1.0216877358061538
+     },
+     {
+      "line": 30353,
+      "cycle": 1185567,
+      "cycles_over": 3,
+      "share": 1.013486277395259
+     },
+     {
+      "line": 30600,
+      "cycle": 1195538,
+      "cycles_over": 3,
+      "share": 1.0135371395222137
+     },
+     {
+      "line": 30854,
+      "cycle": 1205738,
+      "cycles_over": 3,
+      "share": 1.0115542752060946
+     },
+     {
+      "line": 31104,
+      "cycle": 1215882,
+      "cycles_over": 2,
+      "share": 1.0058963690426026
+     },
+     {
+      "line": 31354,
+      "cycle": 1225868,
+      "cycles_over": 3,
+      "share": 1.01178899836043
+     },
+     {
+      "line": 31612,
+      "cycle": 1236088,
+      "cycles_over": 3,
+      "share": 1.012065361248915
+     },
+     {
+      "line": 31866,
+      "cycle": 1246294,
+      "cycles_over": 3,
+      "share": 1.0114001901854408
+     },
+     {
+      "line": 32112,
+      "cycle": 1256372,
+      "cycles_over": 3,
+      "share": 1.0192625447814407
+     },
+     {
+      "line": 32360,
+      "cycle": 1266467,
+      "cycles_over": 3,
+      "share": 1.0227625221148173
+     },
+     {
+      "line": 32606,
+      "cycle": 1276470,
+      "cycles_over": 3,
+      "share": 1.0158937597225304
+     },
+     {
+      "line": 32856,
+      "cycle": 1286534,
+      "cycles_over": 3,
+      "share": 1.0186825684598944
+     },
+     {
+      "line": 33099,
+      "cycle": 1296470,
+      "cycles_over": 3,
+      "share": 1.0103684111385292
+     },
+     {
+      "line": 33345,
+      "cycle": 1306134,
+      "cycles_over": 3,
+      "share": 1.0232296578465139
+     },
+     {
+      "line": 33596,
+      "cycle": 1315784,
+      "cycles_over": 3,
+      "share": 1.0102289449378077
+     },
+     {
+      "line": 33836,
+      "cycle": 1325382,
+      "cycles_over": 1,
+      "share": 1.0030914917791733
+     },
+     {
+      "line": 85337,
+      "cycle": 3529703,
+      "cycles_over": 2,
+      "share": 1.0085623055374526
+     },
+     {
+      "line": 85500,
+      "cycle": 3536582,
+      "cycles_over": 3,
+      "share": 1.0103149592339378
+     }
+    ]
+   },
+   "jerk": {
+    "max": 83.3333333358155,
+    "p999": 26.946585422226885,
+    "cycles_over": 413456,
+    "places_over": 65010
+   }
+  },
+  "B": {
+   "velocity": {
+    "max": 0.3727657778707538,
+    "p999": 0.3248924048410154,
+    "cycles_over": 0,
+    "places_over": 0
+   },
+   "acceleration": {
+    "max": 1.0000000000331966,
+    "p999": 0.9674926791684394,
+    "cycles_over": 0,
+    "places_over": 0,
+    "places": []
+   },
+   "jerk": {
+    "max": 76.0157300033389,
+    "p999": 40.01129095431673,
+    "cycles_over": 687900,
+    "places_over": 90270
+   }
+  },
+  "C": {
+   "velocity": {
+    "max": 0.4360795021353978,
+    "p999": 0.36796722798142256,
+    "cycles_over": 0,
+    "places_over": 0
+   },
+   "acceleration": {
+    "max": 1.0000000000331966,
+    "p999": 0.9999999999621423,
+    "cycles_over": 0,
+    "places_over": 0,
+    "places": []
+   },
+   "jerk": {
+    "max": 89.48862439273066,
+    "p999": 41.666666666569554,
+    "cycles_over": 797945,
+    "places_over": 96792
+   }
+  }
+ },
+ "time_by_block": {
+  "link, B C turning, 0.5 mm or longer": {
+   "blocks": 2438,
+   "path_mm": 5194.448364944497,
+   "time_at_feed_s": 7.420640521349282,
+   "time_s": 234.83
+  },
+  "link, 0.5 mm or longer": {
+   "blocks": 1310,
+   "path_mm": 20285.3712804394,
+   "time_at_feed_s": 28.97910182919914,
+   "time_s": 132.429
+  },
+  "cut, 0.5 mm or longer": {
+   "blocks": 275,
+   "path_mm": 2731.2154416489157,
+   "time_at_feed_s": 163.82429905042295,
+   "time_s": 163.387
+  },
+  "cut, shorter than 0.5 mm": {
+   "blocks": 6798,
+   "path_mm": 1258.6135026368397,
+   "time_at_feed_s": 25.1722700527368,
+   "time_s": 27.865000000000002
+  },
+  "cut, B C turning, shorter than 0.5 mm": {
+   "blocks": 91687,
+   "path_mm": 22452.749755588975,
+   "time_at_feed_s": 449.0549951117795,
+   "time_s": 3755.759
+  },
+  "cut, B C turning, 0.5 mm or longer": {
+   "blocks": 36774,
+   "path_mm": 27360.5511798468,
+   "time_at_feed_s": 547.211023596936,
+   "time_s": 1425.455
+  },
+  "link, shorter than 0.5 mm": {
+   "blocks": 2,
+   "path_mm": 0.2530000000006112,
+   "time_at_feed_s": 0.00036142857142944457,
+   "time_s": 0.015
+  }
+ },
+ "slowdowns_per_metre": 167.1452600667243,
+ "pass_speed_difference_percent": {
+  "mean": 10.975440921808925,
+  "median": 5.014092765457546,
+  "p95": 38.92622345027322,
+  "p99": 75.3857745471292,
+  "share_over_20": 18.1595980627348,
+  "pairs": 265116,
+  "share_of_places_with_a_neighbour": 0.9854953943602287
+ }
+}
